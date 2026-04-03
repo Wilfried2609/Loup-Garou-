@@ -1,0 +1,21 @@
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\Loup Garou_MarkupCompile.cache
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\bin\Debug\net8.0-windows\Loup Garou.exe
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\bin\Debug\net8.0-windows\Loup Garou.deps.json
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\bin\Debug\net8.0-windows\Loup Garou.runtimeconfig.json
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\bin\Debug\net8.0-windows\Loup Garou.dll
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\bin\Debug\net8.0-windows\Loup Garou.pdb
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\Loup Garou.g.resources
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\Loup Garou.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\Loup Garou.AssemblyInfoInputs.cache
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\Loup Garou.AssemblyInfo.cs
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\Loup Garou.csproj.CoreCompileInputs.cache
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\Loup Garou.dll
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\refint\Loup Garou.dll
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\Loup Garou.pdb
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\Loup Garou.genruntimeconfig.cache
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\ref\Loup Garou.dll
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\wilfr\Documents\CODE VSTUDIO\LoupGarou\Loup Garou\obj\Debug\net8.0-windows\Loup Garou_MarkupCompile.lref
